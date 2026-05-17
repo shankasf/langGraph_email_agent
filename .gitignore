@@ -30,12 +30,11 @@ backend/credentials/
 gmail_token.json
 client_secret*.json
 
-# Deployment scratch (contain VPS password)
-_deploy.py
-_deploy.log
-_fixup*.py
-_redeploy.py
-_patch_*.py
+# Deployment scratch (contain VPS password / OAuth secrets)
+_*.py
+_*.log
+_*.json
+_*.sh
 email-agent.tar.gz
 
 # Local sandbox
