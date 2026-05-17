@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.local
+.env.production
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Node
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Project data + secrets (NEVER commit these)
+backend/data/
+backend/credentials/
+*.pem
+gmail_token.json
+client_secret*.json
+
+# Deployment scratch (contain VPS password)
+_deploy.py
+_deploy.log
+_fixup*.py
+_redeploy.py
+_patch_*.py
+email-agent.tar.gz
+
+# Local sandbox
+.sixth/

@@ -1,0 +1,18 @@
+[Unit]
+Description=Email Agent FastAPI backend (uvicorn)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/email-agent/backend
+EnvironmentFile=/opt/email-agent/backend/.env
+ExecStart=/opt/email-agent/backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --proxy-headers --forwarded-allow-ips=127.0.0.1
+Restart=always
+RestartSec=3
+KillSignal=SIGINT
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target

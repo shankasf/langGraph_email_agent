@@ -1,0 +1,19 @@
+[Unit]
+Description=Email Agent Next.js frontend
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/email-agent/frontend
+Environment=NODE_ENV=production
+Environment=PORT=3000
+ExecStart=/opt/email-agent/frontend/node_modules/.bin/next start -p 3000 -H 127.0.0.1
+Restart=always
+RestartSec=3
+KillSignal=SIGINT
+TimeoutStopSec=20
+
+[Install]
+WantedBy=multi-user.target
